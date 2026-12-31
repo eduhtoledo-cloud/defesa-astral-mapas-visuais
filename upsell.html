@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jesus e os Essênios</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Dois livros sobre os anos de Jesus que a Bíblia não conta.">
+<meta name="theme-color" content="#0d2b33">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Mulish:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--noite:#1c0f3a;--roxo:#3b2270;--verde:#0e4633;--vinho:#5e1120;--ouro:#e2b04a;--ouro2:#f6d98b;--papel:#f8eed8;--papel2:#efdfbd;--tinta:#2a1a12;--claro:#f3ead7;
+--t:'Gloock',Georgia,serif;--c:'Mulish',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 1.0625rem/1.6 var(--c);color:var(--tinta);background:var(--papel);overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+section{padding:clamp(3.25rem,9vw,6rem) 1.25rem}
+.in{max-width:68rem;margin:0 auto}
+h1,h2,h3{font-family:var(--t);font-weight:400;line-height:1.12;text-wrap:balance}
+h1{font-size:clamp(2rem,8.2vw,3.6rem)}
+h2{font-size:clamp(1.8rem,6.6vw,2.9rem);margin-bottom:.9rem}
+.sub{max-width:38rem;font-size:1.125rem;text-wrap:pretty}
+.cta{display:flex;align-items:center;justify-content:center;width:100%;max-width:25rem;min-height:3.75rem;padding:.9rem 1.25rem;border-radius:.6rem;background:linear-gradient(#f8dd92,#dfa93d);color:#2b1503;font-weight:800;font-size:1.08rem;text-align:center;text-decoration:none;box-shadow:0 .3rem 0 #97661a,0 .9rem 1.6rem #0005;transition:transform .12s,box-shadow .12s}
+.cta:active{transform:translateY(.2rem);box-shadow:0 .1rem 0 #97661a}
+.cta.simples{background:none;color:var(--roxo);border:2px solid var(--roxo);box-shadow:none}
+:focus-visible{outline:3px solid var(--ouro);outline-offset:3px}
+
+.hero{background:radial-gradient(90% 55% at 50% 42%,#5a35a0 0,#2c1759 48%,var(--noite) 100%);color:var(--claro);text-align:center;padding-top:clamp(2rem,6vw,4rem)}
+.hero .in{display:flex;flex-direction:column;align-items:center;gap:1.5rem}
+.hero h1{max-width:19em}
+.hero h1 b{font-weight:400;color:var(--ouro2)}
+.leque{position:relative;width:min(100%,40rem);aspect-ratio:10/7.1}
+.leque img{position:absolute;border-radius:.35rem;box-shadow:0 .8rem 2rem #0009}
+.leque .m1{width:29%;left:1%;top:27%;transform:rotate(-13deg)}
+.leque .m2{width:29%;right:1%;top:27%;transform:rotate(13deg)}
+.leque .k2{width:36%;left:13%;top:12%;transform:rotate(-7deg)}
+.leque .k3{width:36%;right:13%;top:12%;transform:rotate(7deg)}
+.leque .k1{width:42%;left:29%;top:6%;box-shadow:0 1.2rem 3rem #000c}
+.mock{width:min(100%,36rem);border-radius:.6rem;box-shadow:0 1rem 2.5rem #0008}
+.hero small{font-size:.95rem;color:#d9cdeb;max-width:27rem}
+
+.parte{margin-top:3rem}
+.parte h3{font-size:1.7rem;color:var(--cor)}
+.parte>p{max-width:34rem}
+.trilho{overflow:hidden;margin:1.1rem -1.25rem 0;padding:.3rem 0 1.4rem}
+.passa{display:flex;width:max-content;animation:anda 75s linear infinite}
+.parte:nth-of-type(even) .passa{animation-direction:reverse}
+.trilho:active .passa,body:has(#zoom[open]) .passa{animation-play-state:paused}
+@media(hover:hover){.trilho:hover .passa{animation-play-state:paused}}
+.trilho button{flex:none;width:min(66vw,17rem);margin-right:.9rem;padding:0;border:0;background:none;cursor:zoom-in;border-radius:.4rem}
+.trilho img{width:100%;border-radius:.4rem;box-shadow:0 .5rem 1.2rem #3a220f40}
+@media(prefers-reduced-motion:reduce){.trilho{overflow-x:auto}.passa{animation:none}}
+.pe{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem}
+.pe p{font-size:1rem}
+.pe b{color:var(--cor)}
+.centro{display:flex;justify-content:center;margin-top:2.75rem}
+
+.bonus{background:var(--papel2)}
+.lista{display:grid;gap:1.6rem;margin-top:2.2rem}
+.item{display:grid;grid-template-columns:6.6rem 1fr;gap:1.1rem;align-items:center}
+.item>img,.lombada{width:100%;aspect-ratio:2/3;border-radius:.3rem;box-shadow:0 .5rem 1.1rem #3a220f55}
+.lombada{display:flex;align-items:center;justify-content:center;text-align:center;padding:.6rem;background:var(--f,var(--roxo));color:var(--ouro2);border:2px solid var(--ouro);outline:1px solid var(--ouro);outline-offset:-.45rem;font:400 .95rem/1.15 var(--t)}
+.item h3{font-size:1.3rem}
+.item em{font-style:normal;font-size:.95rem;color:#6d5138;display:block}
+.item span{display:block;margin-top:.45rem;font-weight:800;font-size:.9rem;color:var(--roxo)}
+
+.oferta{background:linear-gradient(var(--noite),#2c1759);color:var(--claro)}
+.planos{display:grid;gap:1.75rem;margin-top:2.2rem;align-items:start}
+.plano{background:var(--papel);color:var(--tinta);border-radius:.9rem;padding:1.7rem 1.35rem}
+.plano.top{border:3px solid var(--ouro);box-shadow:0 0 3.5rem #e2b04a44}
+.plano h3{font-size:1.75rem}
+.plano .selo{display:inline-block;margin-bottom:.8rem;padding:.25rem .75rem;border-radius:.3rem;background:var(--roxo);color:var(--ouro2);font-weight:800;font-size:.9rem}
+.plano ul{list-style:none;padding:0;margin:1.2rem 0;display:grid;gap:.65rem}
+.plano li{padding-left:1.8rem;position:relative}
+.plano li::before{content:"";position:absolute;left:.15rem;top:.3rem;width:.95rem;height:.5rem;border:solid var(--verde);border-width:0 0 3px 3px;transform:rotate(-45deg)}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.1rem}
+.tres img{border-radius:.25rem;box-shadow:0 .3rem .8rem #0004}
+.preco{font-family:var(--t);font-size:3.1rem;line-height:1;margin-bottom:1.2rem;font-variant-numeric:lining-nums}
+.preco small{font:600 1rem var(--c);margin-left:.35rem}
+.nota{margin-top:1.75rem;text-align:center;font-size:1.1rem;text-wrap:balance}
+
+.quem{background:var(--papel2)}
+.quem .in{display:grid;gap:1.6rem}
+.quem p+p{margin-top:1rem}.quem h3{font-size:1.4rem;margin:1.7rem 0 .9rem}.quem ul{list-style:none;padding:0;margin:0 0 1.3rem;display:grid;gap:.9rem}.quem li{border-top:1px solid #b9995f;padding-top:.9rem}
+.garantia{background:var(--verde);color:var(--claro)}
+.garantia .in{display:grid;gap:1.6rem;justify-items:start}
+.selo-g{width:min(68vw,19rem);height:auto;justify-self:center;filter:drop-shadow(0 .8rem 1.2rem #0007)}
+.garantia p{margin-bottom:1.6rem;font-size:1.2rem}
+@media(max-width:49.99rem){.garantia .in{justify-items:center;text-align:center}.garantia .cta{margin:0 auto}}
+
+details{border-bottom:1px solid #b9995f}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;min-height:3.9rem;padding:.8rem 0;font-weight:800;font-size:1.08rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:600 1.8rem/1 var(--c);color:var(--roxo)}
+details[open] summary::after{content:"\2212"}
+details p{padding:0 2rem 1.2rem 0;max-width:42rem}
+.fecho{background:var(--noite);color:var(--claro);text-align:center}
+.fecho .in{display:flex;flex-direction:column;align-items:center;gap:1rem}
+footer{background:#120927;color:#b9add0;padding:1.4rem 1.25rem;font-size:.75rem;text-align:center}
+
+.falta{border:2px dashed #b3541e;border-radius:.7rem;background:#fff7e6;color:#7c3610;padding:1.4rem;font-weight:600}
+.schmidt{margin:0;width:100%;max-width:21rem;justify-self:center}.schmidt img{width:100%;border-radius:.5rem;border:3px solid var(--ouro);box-shadow:0 .8rem 1.8rem #3a220f55}.schmidt figcaption{margin-top:.8rem;font-size:.95rem;color:#6d5138;text-align:center}.schmidt b{display:block;font:400 1.35rem/1.3 var(--t);color:var(--tinta)}
+.retrato{width:9rem;aspect-ratio:1;display:grid;place-items:center;text-align:center;padding:.5rem}
+
+dialog{border:0;padding:0;background:none;margin:auto;max-width:min(94vw,40rem);max-height:94dvh}
+dialog::backdrop{background:#0d0620ee}
+dialog img{max-height:86dvh;width:auto;border-radius:.4rem;margin:auto}
+dialog button{display:block;margin:.6rem auto 0;min-height:2.75rem;padding:0 1.6rem;border:0;border-radius:.4rem;background:var(--ouro2);color:#2b1503;font:800 1rem var(--c);cursor:pointer}
+
+@media(min-width:50rem){
+ .lista{grid-template-columns:1fr 1fr;gap:2.4rem 3rem}.item{grid-template-columns:8.5rem 1fr}
+ .planos{grid-template-columns:5fr 6fr;gap:2rem}.plano{padding:2.2rem}
+ .quem .in{grid-template-columns:20rem 1fr;gap:3.5rem;align-items:center}
+ .garantia .in{grid-template-columns:auto 1fr;gap:4rem;align-items:center}
+ .duvidas .in{max-width:48rem}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+.convite{width:min(82vw,19.5rem);max-width:none;max-height:96dvh;overflow-y:auto;border:3px solid var(--ouro);border-radius:1rem;background:radial-gradient(90% 60% at 50% 40%,#5a35a0,#2c1759 60%,var(--noite));color:var(--claro);padding:1.1rem 1rem .6rem;text-align:center}
+.convite h2{font-size:1.4rem;margin-bottom:.35rem}
+.convite h2 b,.saida h1 b{font-weight:400;color:var(--ouro2)}
+.convite p{font-size:1rem;line-height:1.4}
+.convite p.por{font-size:2.6rem;line-height:1.1;margin-bottom:.6rem}
+.convite .cta{min-height:3.2rem;padding:.6rem;font-size:1rem}
+.convite .linkx{margin-top:.5rem;font-size:.92rem}
+.roda{position:relative;width:min(56vw,13rem,40dvh);margin:.8rem auto}
+.roda svg{display:block;width:100%;filter:drop-shadow(0 .7rem 1.1rem #0008)}
+.giro{transform-origin:200px 200px;transition:transform 4.6s cubic-bezier(.12,.72,.08,1)}
+.convite button.cta{width:100%;border:0;font-family:var(--c);margin:0 auto;cursor:pointer}
+.convite button.x{margin:.8rem auto 0;background:none;color:#d9cdeb;font:600 .98rem var(--c);text-decoration:underline;min-height:2.75rem}
+.convite .fim{display:none}
+.convite.aberto .ini{display:none}.convite.aberto .fim{display:block;animation:sobe .5s ease-out}
+@keyframes sobe{from{opacity:0;transform:translateY(1rem)}}
+.inclui{list-style:none;padding:0;margin:1rem auto;display:grid;gap:.4rem;text-align:left;width:fit-content}
+.inclui li{position:relative;padding-left:1.7rem}
+.inclui li::before{position:absolute;left:0;content:"\2713";color:var(--ouro2);font-weight:800;margin-right:.6rem}
+.de{color:#cbbde4;margin-top:.6rem}.por{font-family:var(--t);font-size:3.2rem;line-height:1.1;color:var(--ouro2);margin-bottom:.9rem}
+.convite .tres{max-width:11.5rem;margin:.7rem auto}
+.convite .cta,.saida .cta{margin:0 auto}
+.linkx{display:inline-block;margin-top:.9rem;padding:.6rem;color:#d9cdeb;font-size:.98rem}
+.ultimo{background:var(--ouro2);color:#2b1503;text-align:center;font-weight:800;padding:.7rem 1rem;line-height:1.3}
+.saida{background:radial-gradient(90% 34rem at 50% 24rem,#5a35a0 0,#2c1759 55%,var(--noite) 100%) var(--noite);color:var(--claro);text-align:center;padding-top:1.7rem;padding-bottom:3rem}
+.saida .in{max-width:36rem}.saida h1{font-size:clamp(1.9rem,7.6vw,3rem);margin-bottom:.7rem}
+.kit{position:relative;width:min(100%,25rem);aspect-ratio:10/8.2;margin:1.2rem auto}
+.kit img{position:absolute;border-radius:.3rem;box-shadow:0 .7rem 1.6rem #0009}
+.kit .b1{width:29%;left:4%;top:2%;transform:rotate(-8deg)}.kit .b2{width:29%;left:35.5%;top:0}.kit .b3{width:29%;right:4%;top:2%;transform:rotate(8deg)}
+.kit .f1{width:35%;left:0;bottom:1%;transform:rotate(-5deg)}.kit .f3{width:35%;right:0;bottom:1%;transform:rotate(5deg)}.kit .f2{width:38%;left:31%;bottom:0}
+.saida .por{margin-bottom:.3rem}.saida .por+p{margin-bottom:1rem}
+.mostra{background:var(--papel);text-align:center;padding-left:0;padding-right:0;overflow:hidden}
+.mostra .in{padding:0 1.25rem}
+.esteira{overflow:hidden;margin-top:1.4rem;padding:.4rem 0 1.4rem}
+.fila{display:flex;width:max-content;animation:anda 48s linear infinite}
+.fila img{width:min(58vw,15rem);margin-right:.9rem;border-radius:.4rem;box-shadow:0 .5rem 1.2rem #3a220f40}
+.esteira:hover .fila{animation-play-state:paused}
+@keyframes anda{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.esteira{overflow-x:auto}.fila{animation:none}}
+.mexe{background:var(--noite);color:var(--claro)}.mexe .in{max-width:36rem}
+.mexe ul{list-style:none;padding:0;margin:1.4rem 0}
+.mexe li{border-top:1px solid #6b4fa8;padding:1rem 0}
+.mexe li b{display:block;font:400 1.35rem/1.2 var(--t);color:var(--ouro2);margin-bottom:.3rem}
+.ultima{background:linear-gradient(#2c1759,var(--noite));color:var(--claro);text-align:center}.ultima .in{max-width:34rem}
+.ultima .cta{margin:1.2rem auto 0}.ultima .por{margin-bottom:.3rem}
+.ultima .selo-g{width:9rem;margin:1.6rem auto .8rem}
+</style>
+<style>
+:root{--mar:#0d2b33;--mar2:#174552;--barro:#8a3b22;--areia:#f6ead2}
+.topo{background:var(--barro);color:#fff3dc;text-align:center;font-weight:800;padding:.7rem 1rem;line-height:1.35}
+.up{background:radial-gradient(90% 34rem at 50% 24rem,#23616f 0,var(--mar2) 45%,var(--mar) 100%) var(--mar);color:var(--claro);text-align:center;padding-top:1.7rem;padding-bottom:3rem}
+.up .in{max-width:36rem}.up h1{font-size:clamp(2rem,8.4vw,3.2rem);margin-bottom:.7rem}.up h1 b{font-weight:400;color:var(--ouro2)}
+.trio{position:relative;width:min(100%,25rem);aspect-ratio:10/7.6;margin:1.4rem auto}
+.trio img,.trio .lombada{position:absolute;width:38%;aspect-ratio:2/3;border-radius:.3rem;box-shadow:0 .8rem 1.8rem #000a}
+.trio .e{left:0;top:9%;transform:rotate(-7deg)}.trio .d{right:0;top:9%;transform:rotate(7deg)}.trio .c{left:27.5%;top:0;width:45%}
+.um{width:min(62vw,16rem);margin:1.4rem auto;border-radius:.35rem;box-shadow:0 1rem 2.2rem #000a}
+.preco1{font-family:var(--t);font-size:3.2rem;line-height:1.1;color:var(--ouro2)}
+.compra{margin:1rem auto 0;max-width:25rem}
+cakto-upsell-buttons,cakto-upsell-accept,cakto-upsell-reject{display:block;width:100%}
+cakto-upsell-accept::part(button){width:100%;min-height:3.75rem;padding:.9rem 1rem;border:0;border-radius:.6rem;background:linear-gradient(#f8dd92,#dfa93d);color:#2b1503;font:800 1.08rem/1.25 Mulish,system-ui,sans-serif;box-shadow:0 .3rem 0 #97661a,0 .9rem 1.6rem #0005;cursor:pointer}
+cakto-upsell-reject::part(button){width:100%;min-height:2.9rem;margin-top:.9rem;padding:.5rem;border:0;background:none;color:#dfe9e6;font:600 1rem/1.3 Mulish,system-ui,sans-serif;text-decoration:underline;cursor:pointer}
+.mini{font-size:.95rem;color:#c9dcd9;margin-top:.5rem}
+.livros{background:var(--areia)}.livros .in{max-width:56rem}
+.livro{display:grid;gap:1.3rem;margin-top:2.6rem;justify-items:center}
+.livro>img,.livro>.lombada{width:min(54vw,13rem);aspect-ratio:2/3;border-radius:.3rem;box-shadow:0 .7rem 1.5rem #3a220f66}
+.livro h3{font-size:1.6rem;color:var(--barro)}.livro em{font-style:normal;color:#6d5138;display:block;margin-bottom:.7rem}
+.livro ul,.pontos{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.livro li,.pontos li{position:relative;padding-left:1.7rem}
+.livro li::before,.pontos li::before{content:"\2713";position:absolute;left:0;font-weight:800;color:var(--barro)}
+.liga{background:var(--barro);color:#fff3dc}.liga .in{max-width:36rem}
+.liga p+p{margin-top:1rem}
+.fim2{background:var(--mar);color:var(--claro);text-align:center}.fim2 .in{max-width:36rem}
+.fim2 .selo-g{width:9rem;margin:1.4rem auto .8rem}.fim2 .preco1{margin-top:1rem}
+@media(min-width:50rem){.livro{grid-template-columns:13rem 1fr;gap:2.5rem;align-items:center}}
+</style>
+</head>
+<body>
+<p class="topo">Seu kit vai para o seu e-mail. Falta só uma escolha.</p>
+<section class="up"><div class="in">
+<h1>Onde Jesus esteve <b>nos anos que a Bíblia não conta?</b></h1>
+<p>Ele aparece menino no templo. Depois, silêncio. Quando volta, já é adulto e está pronto. Dois livros contam o que a tradição esotérica diz sobre esse intervalo.</p>
+<div class="trio"><img class="e" src="img/K11.webp" width="720" height="1080" alt="Capa: O Caminho dos Essênios"><img class="d" src="img/K12.webp" width="720" height="1080" alt="Capa: A Vida Mística de Jesus"><img class="c" src="img/K10.webp" width="720" height="1080" alt="Capa: Jesus e os Essênios"></div>
+<p>Os dois livros e a linha do tempo por</p><p class="preco1">R$ 19,90</p>
+<div class="compra"><cakto-upsell-buttons>
+<cakto-upsell-accept bg-color="#e2b04a" text-color="#2b1503" upsell-accept-url="members_area" offer-id="33iq76d" offer-type="upsell" upsell-reject-url="downsell.html">SIM, QUERO OS DOIS LIVROS</cakto-upsell-accept>
+<cakto-upsell-reject upsell-reject-url="downsell.html">Não, quero só o que já comprei</cakto-upsell-reject>
+</cakto-upsell-buttons></div>
+<p class="mini">Esta oferta aparece só agora, logo depois da sua compra.</p>
+</div></section>
+<section class="livros"><div class="in"><h2>Um silêncio de quase vinte anos. Dois livros para atravessar.</h2>
+<div class="livro"><img class="" src="img/K12.webp" width="720" height="1080" alt="Capa: A Vida Mística de Jesus" loading="lazy"><div><h3>A Vida Mística de Jesus</h3><em>H. Spencer Lewis, 224 páginas</em>
+<p>O autor viajou pela Palestina e pelo Egito atrás dessa história e escreveu, capítulo por capítulo, a versão que a tradição rosacruz guarda.</p>
+<ul><li>O mistério dos essênios</li><li>A infância de Jesus</li><li>Como ele alcançou a maestria</li><li>A versão do autor sobre a crucificação e a ressurreição</li><li>A vida desconhecida de Jesus</li></ul></div></div>
+<div class="livro"><img class="" src="img/K11.webp" width="720" height="1080" alt="Capa: O Caminho dos Essênios" loading="lazy"><div><h3>O Caminho dos Essênios</h3><em>Anne e Daniel Meurois-Givaudan, 457 páginas</em>
+<p>Lido como uma história. Simão, um menino da Galileia, entra na escola dos essênios e, anos depois, caminha ao lado do Mestre.</p>
+<ul><li>A vida dentro da escola do Krmel</li><li>A leitura da aura, ensinada aos alunos</li><li>A viagem ao Egito</li><li>Os dezessete anos de Jesus longe dali</li><li>A noite do Getsêmane e o Gólgota</li></ul></div></div>
+</div></section>
+<section class="liga"><div class="in"><h2>Por que isso combina com o seu kit</h2>
+<p>Você acabou de levar os mapas, com os símbolos e as práticas da tradição. Aqui você vê pessoas vivendo esse conhecimento.</p>
+<p>E a linha do tempo ilustrada coloca tudo em ordem, para você não se perder entre os nomes e os lugares.</p></div></section>
+<section class="fim2"><div class="in"><h2>Leve a história junto com os símbolos</h2>
+<p>Um clique e os dois livros entram no seu pedido. Você não preenche seus dados de novo.</p>
+<img class="selo-g" src="img/selo-garantia.webp" width="639" height="640" loading="lazy" alt="Selo: garantia de 7 dias, sem risco"><p>Se não gostar, peça seu dinheiro de volta.</p><p class="preco1">R$ 19,90</p><div class="compra"><cakto-upsell-buttons>
+<cakto-upsell-accept bg-color="#e2b04a" text-color="#2b1503" upsell-accept-url="members_area" offer-id="33iq76d" offer-type="upsell" upsell-reject-url="downsell.html">SIM, QUERO OS DOIS LIVROS</cakto-upsell-accept>
+<cakto-upsell-reject upsell-reject-url="downsell.html">Não, quero só o que já comprei</cakto-upsell-reject>
+</cakto-upsell-buttons></div>
+</div></section><footer><p>Material de estudo e leitura. Traz a visão dos autores e da tradição esotérica, diferente do que as igrejas ensinam.</p></footer><script src="https://caktoscripts.nyc3.cdn.digitaloceanspaces.com/upsell.js"></script></body></html>

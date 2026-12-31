@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Defesa Astral, Cabala e Árvore da Vida em Mapas Visuais</title>
+<meta name="description" content="Até 150 aulas ilustradas de uma página, em português simples. PDF para celular ou impressão.">
+<meta name="theme-color" content="#1c0f3a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Mulish:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--noite:#1c0f3a;--roxo:#3b2270;--verde:#0e4633;--vinho:#5e1120;--ouro:#e2b04a;--ouro2:#f6d98b;--papel:#f8eed8;--papel2:#efdfbd;--tinta:#2a1a12;--claro:#f3ead7;
+--t:'Gloock',Georgia,serif;--c:'Mulish',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 1.0625rem/1.6 var(--c);color:var(--tinta);background:var(--papel);overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+section{padding:clamp(3.25rem,9vw,6rem) 1.25rem}
+.in{max-width:68rem;margin:0 auto}
+h1,h2,h3{font-family:var(--t);font-weight:400;line-height:1.12;text-wrap:balance}
+h1{font-size:clamp(2rem,8.2vw,3.6rem)}
+h2{font-size:clamp(1.8rem,6.6vw,2.9rem);margin-bottom:.9rem}
+.sub{max-width:38rem;font-size:1.125rem;text-wrap:pretty}
+.cta{display:flex;align-items:center;justify-content:center;width:100%;max-width:25rem;min-height:3.75rem;padding:.9rem 1.25rem;border-radius:.6rem;background:linear-gradient(#f8dd92,#dfa93d);color:#2b1503;font-weight:800;font-size:1.08rem;text-align:center;text-decoration:none;box-shadow:0 .3rem 0 #97661a,0 .9rem 1.6rem #0005;transition:transform .12s,box-shadow .12s}
+.cta:active{transform:translateY(.2rem);box-shadow:0 .1rem 0 #97661a}
+.cta.simples{background:none;color:var(--roxo);border:2px solid var(--roxo);box-shadow:none}
+:focus-visible{outline:3px solid var(--ouro);outline-offset:3px}
+
+.hero{background:radial-gradient(90% 55% at 50% 42%,#5a35a0 0,#2c1759 48%,var(--noite) 100%);color:var(--claro);text-align:center;padding-top:clamp(2rem,6vw,4rem)}
+.hero .in{display:flex;flex-direction:column;align-items:center;gap:1.5rem}
+.hero h1{max-width:19em}
+.hero h1 b{font-weight:400;color:var(--ouro2)}
+.leque{position:relative;width:min(100%,40rem);aspect-ratio:10/7.1}
+.leque img{position:absolute;border-radius:.35rem;box-shadow:0 .8rem 2rem #0009}
+.leque .m1{width:29%;left:1%;top:27%;transform:rotate(-13deg)}
+.leque .m2{width:29%;right:1%;top:27%;transform:rotate(13deg)}
+.leque .k2{width:36%;left:13%;top:12%;transform:rotate(-7deg)}
+.leque .k3{width:36%;right:13%;top:12%;transform:rotate(7deg)}
+.leque .k1{width:42%;left:29%;top:6%;box-shadow:0 1.2rem 3rem #000c}
+.mock{width:min(100%,36rem);border-radius:.6rem;box-shadow:0 1rem 2.5rem #0008}
+.hero small{font-size:.95rem;color:#d9cdeb;max-width:27rem}
+
+.parte{margin-top:3rem}
+.parte h3{font-size:1.7rem;color:var(--cor)}
+.parte>p{max-width:34rem}
+.trilho{overflow:hidden;margin:1.1rem -1.25rem 0;padding:.3rem 0 1.4rem}
+.passa{display:flex;width:max-content;animation:anda 75s linear infinite}
+.parte:nth-of-type(even) .passa{animation-direction:reverse}
+.trilho:active .passa,body:has(#zoom[open]) .passa{animation-play-state:paused}
+@media(hover:hover){.trilho:hover .passa{animation-play-state:paused}}
+.trilho button{flex:none;width:min(66vw,17rem);margin-right:.9rem;padding:0;border:0;background:none;cursor:zoom-in;border-radius:.4rem}
+.trilho img{width:100%;border-radius:.4rem;box-shadow:0 .5rem 1.2rem #3a220f40}
+@media(prefers-reduced-motion:reduce){.trilho{overflow-x:auto}.passa{animation:none}}
+.pe{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem}
+.pe p{font-size:1rem}
+.pe b{color:var(--cor)}
+.centro{display:flex;justify-content:center;margin-top:2.75rem}
+
+.bonus{background:var(--papel2)}
+.lista{display:grid;gap:1.6rem;margin-top:2.2rem}
+.item{display:grid;grid-template-columns:6.6rem 1fr;gap:1.1rem;align-items:center}
+.item>img,.lombada{width:100%;aspect-ratio:2/3;border-radius:.3rem;box-shadow:0 .5rem 1.1rem #3a220f55}
+.lombada{display:flex;align-items:center;justify-content:center;text-align:center;padding:.6rem;background:var(--f,var(--roxo));color:var(--ouro2);border:2px solid var(--ouro);outline:1px solid var(--ouro);outline-offset:-.45rem;font:400 .95rem/1.15 var(--t)}
+.item h3{font-size:1.3rem}
+.item em{font-style:normal;font-size:.95rem;color:#6d5138;display:block}
+.item span{display:block;margin-top:.45rem;font-weight:800;font-size:.9rem;color:var(--roxo)}
+
+.oferta{background:linear-gradient(var(--noite),#2c1759);color:var(--claro)}
+.planos{display:grid;gap:1.75rem;margin-top:2.2rem;align-items:start}
+.plano{background:var(--papel);color:var(--tinta);border-radius:.9rem;padding:1.7rem 1.35rem}
+.plano.top{border:3px solid var(--ouro);box-shadow:0 0 3.5rem #e2b04a44}
+.plano h3{font-size:1.75rem}
+.plano .selo{display:inline-block;margin-bottom:.8rem;padding:.25rem .75rem;border-radius:.3rem;background:var(--roxo);color:var(--ouro2);font-weight:800;font-size:.9rem}
+.plano ul{list-style:none;padding:0;margin:1.2rem 0;display:grid;gap:.65rem}
+.plano li{padding-left:1.8rem;position:relative}
+.plano li::before{content:"";position:absolute;left:.15rem;top:.3rem;width:.95rem;height:.5rem;border:solid var(--verde);border-width:0 0 3px 3px;transform:rotate(-45deg)}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.1rem}
+.tres img{border-radius:.25rem;box-shadow:0 .3rem .8rem #0004}
+.preco{font-family:var(--t);font-size:3.1rem;line-height:1;margin-bottom:1.2rem;font-variant-numeric:lining-nums}
+.preco small{font:600 1rem var(--c);margin-left:.35rem}
+.nota{margin-top:1.75rem;text-align:center;font-size:1.1rem;text-wrap:balance}
+
+.quem{background:var(--papel2)}
+.quem .in{display:grid;gap:1.6rem}
+.quem p+p{margin-top:1rem}.quem h3{font-size:1.4rem;margin:1.7rem 0 .9rem}.quem ul{list-style:none;padding:0;margin:0 0 1.3rem;display:grid;gap:.9rem}.quem li{border-top:1px solid #b9995f;padding-top:.9rem}
+.garantia{background:var(--verde);color:var(--claro)}
+.garantia .in{display:grid;gap:1.6rem;justify-items:start}
+.selo-g{width:min(68vw,19rem);height:auto;justify-self:center;filter:drop-shadow(0 .8rem 1.2rem #0007)}
+.garantia p{margin-bottom:1.6rem;font-size:1.2rem}
+@media(max-width:49.99rem){.garantia .in{justify-items:center;text-align:center}.garantia .cta{margin:0 auto}}
+
+details{border-bottom:1px solid #b9995f}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;min-height:3.9rem;padding:.8rem 0;font-weight:800;font-size:1.08rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:600 1.8rem/1 var(--c);color:var(--roxo)}
+details[open] summary::after{content:"\2212"}
+details p{padding:0 2rem 1.2rem 0;max-width:42rem}
+.fecho{background:var(--noite);color:var(--claro);text-align:center}
+.fecho .in{display:flex;flex-direction:column;align-items:center;gap:1rem}
+footer{background:#120927;color:#b9add0;padding:1.4rem 1.25rem;font-size:.75rem;text-align:center}
+
+.falta{border:2px dashed #b3541e;border-radius:.7rem;background:#fff7e6;color:#7c3610;padding:1.4rem;font-weight:600}
+.schmidt{margin:0;width:100%;max-width:21rem;justify-self:center}.schmidt img{width:100%;border-radius:.5rem;border:3px solid var(--ouro);box-shadow:0 .8rem 1.8rem #3a220f55}.schmidt figcaption{margin-top:.8rem;font-size:.95rem;color:#6d5138;text-align:center}.schmidt b{display:block;font:400 1.35rem/1.3 var(--t);color:var(--tinta)}
+.retrato{width:9rem;aspect-ratio:1;display:grid;place-items:center;text-align:center;padding:.5rem}
+
+dialog{border:0;padding:0;background:none;margin:auto;max-width:min(94vw,40rem);max-height:94dvh}
+dialog::backdrop{background:#0d0620ee}
+dialog img{max-height:86dvh;width:auto;border-radius:.4rem;margin:auto}
+dialog button{display:block;margin:.6rem auto 0;min-height:2.75rem;padding:0 1.6rem;border:0;border-radius:.4rem;background:var(--ouro2);color:#2b1503;font:800 1rem var(--c);cursor:pointer}
+
+@media(min-width:50rem){
+ .lista{grid-template-columns:1fr 1fr;gap:2.4rem 3rem}.item{grid-template-columns:8.5rem 1fr}
+ .planos{grid-template-columns:5fr 6fr;gap:2rem}.plano{padding:2.2rem}
+ .quem .in{grid-template-columns:20rem 1fr;gap:3.5rem;align-items:center}
+ .garantia .in{grid-template-columns:auto 1fr;gap:4rem;align-items:center}
+ .duvidas .in{max-width:48rem}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+.convite{width:min(82vw,19.5rem);max-width:none;max-height:96dvh;overflow-y:auto;border:3px solid var(--ouro);border-radius:1rem;background:radial-gradient(90% 60% at 50% 40%,#5a35a0,#2c1759 60%,var(--noite));color:var(--claro);padding:1.1rem 1rem .6rem;text-align:center}
+.convite h2{font-size:1.4rem;margin-bottom:.35rem}
+.convite h2 b,.saida h1 b{font-weight:400;color:var(--ouro2)}
+.convite p{font-size:1rem;line-height:1.4}
+.convite p.por{font-size:2.6rem;line-height:1.1;margin-bottom:.6rem}
+.convite .cta{min-height:3.2rem;padding:.6rem;font-size:1rem}
+.convite .linkx{margin-top:.5rem;font-size:.92rem}
+.roda{position:relative;width:min(56vw,13rem,40dvh);margin:.8rem auto}
+.roda svg{display:block;width:100%;filter:drop-shadow(0 .7rem 1.1rem #0008)}
+.giro{transform-origin:200px 200px;transition:transform 4.6s cubic-bezier(.12,.72,.08,1)}
+.convite button.cta{width:100%;border:0;font-family:var(--c);margin:0 auto;cursor:pointer}
+.convite button.x{margin:.8rem auto 0;background:none;color:#d9cdeb;font:600 .98rem var(--c);text-decoration:underline;min-height:2.75rem}
+.convite .fim{display:none}
+.convite.aberto .ini{display:none}.convite.aberto .fim{display:block;animation:sobe .5s ease-out}
+@keyframes sobe{from{opacity:0;transform:translateY(1rem)}}
+.inclui{list-style:none;padding:0;margin:1rem auto;display:grid;gap:.4rem;text-align:left;width:fit-content}
+.inclui li{position:relative;padding-left:1.7rem}
+.inclui li::before{position:absolute;left:0;content:"\2713";color:var(--ouro2);font-weight:800;margin-right:.6rem}
+.de{color:#cbbde4;margin-top:.6rem}.por{font-family:var(--t);font-size:3.2rem;line-height:1.1;color:var(--ouro2);margin-bottom:.9rem}
+.convite .tres{max-width:11.5rem;margin:.7rem auto}
+.convite .cta,.saida .cta{margin:0 auto}
+.linkx{display:inline-block;margin-top:.9rem;padding:.6rem;color:#d9cdeb;font-size:.98rem}
+.ultimo{background:var(--ouro2);color:#2b1503;text-align:center;font-weight:800;padding:.7rem 1rem;line-height:1.3}
+.saida{background:radial-gradient(90% 34rem at 50% 24rem,#5a35a0 0,#2c1759 55%,var(--noite) 100%) var(--noite);color:var(--claro);text-align:center;padding-top:1.7rem;padding-bottom:3rem}
+.saida .in{max-width:36rem}.saida h1{font-size:clamp(1.9rem,7.6vw,3rem);margin-bottom:.7rem}
+.kit{position:relative;width:min(100%,25rem);aspect-ratio:10/8.2;margin:1.2rem auto}
+.kit img{position:absolute;border-radius:.3rem;box-shadow:0 .7rem 1.6rem #0009}
+.kit .b1{width:29%;left:4%;top:2%;transform:rotate(-8deg)}.kit .b2{width:29%;left:35.5%;top:0}.kit .b3{width:29%;right:4%;top:2%;transform:rotate(8deg)}
+.kit .f1{width:35%;left:0;bottom:1%;transform:rotate(-5deg)}.kit .f3{width:35%;right:0;bottom:1%;transform:rotate(5deg)}.kit .f2{width:38%;left:31%;bottom:0}
+.saida .por{margin-bottom:.3rem}.saida .por+p{margin-bottom:1rem}
+.mostra{background:var(--papel);text-align:center;padding-left:0;padding-right:0;overflow:hidden}
+.mostra .in{padding:0 1.25rem}
+.esteira{overflow:hidden;margin-top:1.4rem;padding:.4rem 0 1.4rem}
+.fila{display:flex;width:max-content;animation:anda 48s linear infinite}
+.fila img{width:min(58vw,15rem);margin-right:.9rem;border-radius:.4rem;box-shadow:0 .5rem 1.2rem #3a220f40}
+.esteira:hover .fila{animation-play-state:paused}
+@keyframes anda{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.esteira{overflow-x:auto}.fila{animation:none}}
+.mexe{background:var(--noite);color:var(--claro)}.mexe .in{max-width:36rem}
+.mexe ul{list-style:none;padding:0;margin:1.4rem 0}
+.mexe li{border-top:1px solid #6b4fa8;padding:1rem 0}
+.mexe li b{display:block;font:400 1.35rem/1.2 var(--t);color:var(--ouro2);margin-bottom:.3rem}
+.ultima{background:linear-gradient(#2c1759,var(--noite));color:var(--claro);text-align:center}.ultima .in{max-width:34rem}
+.ultima .cta{margin:1.2rem auto 0}.ultima .por{margin-bottom:.3rem}
+.ultima .selo-g{width:9rem;margin:1.6rem auto .8rem}
+</style>
+</head>
+<body>
+
+<section class="hero"><div class="in">
+<h1>Entenda <b>Defesa Astral, Cabala e Árvore da Vida</b> em mapas visuais, sem se perder em livro difícil</h1>
+<div class="leque" role="img" aria-label="Capas das três partes e páginas dos mapas"><img class="m1" src="img/D01.webp" width="720" height="1080" alt=""><img class="m2" src="img/A03.webp" width="720" height="1080" alt=""><img class="k2" src="img/K02.webp" width="720" height="1080" alt=""><img class="k3" src="img/K03.webp" width="720" height="1080" alt=""><img class="k1" src="img/K01.webp" width="720" height="1080" alt=""></div>
+<p class="sub">Até 150 aulas ilustradas de uma página, em português simples. Você olha o desenho, lê a explicação curta e entende.</p>
+<a class="cta" href="#oferta">QUERO OS MAPAS</a>
+<small>PDF para celular ou impressão. Acesso por <span style="white-space:nowrap">e-mail</span> após o pagamento. A partir de R$ 12,90.</small>
+</div></section>
+
+<section><div class="in">
+<h2>Uma página por assunto. Uma aula por página.</h2>
+<p class="sub">Nada de parágrafo sem fim. Cada mapa traz um desenho, os pontos principais e uma frase para guardar. Toque em um mapa para ver de perto.</p>
+<div class="parte" style="--cor:var(--roxo)"><h3>Defesa Astral</h3><p>Para entender o que você sente e o que a tradição ensina sobre se proteger.</p><div class="trilho"><div class="passa"><button><img src="img/K01.webp" width="720" height="1080" loading="lazy" alt="Capa: Defesa Astral em Mapas Visuais"></button><button><img src="img/D01.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Defesa Astral, amostra 1"></button><button><img src="img/D02.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Defesa Astral, amostra 2"></button><button><img src="img/D03.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Defesa Astral, amostra 3"></button><button><img src="img/D04.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Defesa Astral, amostra 4"></button><button><img src="img/D05.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Defesa Astral, amostra 5"></button><button><img src="img/D06.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Defesa Astral, amostra 6"></button><button><img src="img/D07.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Defesa Astral, amostra 7"></button><button><img src="img/D08.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Defesa Astral, amostra 8"></button><button><img src="img/D09.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Defesa Astral, amostra 9"></button><button><img src="img/D10.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Defesa Astral, amostra 10"></button><button tabindex="-1" aria-hidden="true"><img src="img/K01.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/D01.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/D02.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/D03.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/D04.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/D05.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/D06.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/D07.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/D08.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/D09.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/D10.webp" width="720" height="1080" loading="lazy" alt=""></button></div></div><div class="pe"><p><b>45 mapas:</b> Sinais de um ataque astral, quem drena sua energia, o corpo astral, os habitantes do astral e as defesas da tradição.</p></div></div><div class="parte" style="--cor:var(--verde)"><h3>Árvore da Vida</h3><p>Para olhar o símbolo mais famoso do ocultismo e saber ler.</p><div class="trilho"><div class="passa"><button><img src="img/K02.webp" width="720" height="1080" loading="lazy" alt="Capa: Árvore da Vida em Mapas Visuais"></button><button><img src="img/A01.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Árvore da Vida, amostra 1"></button><button><img src="img/A02.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Árvore da Vida, amostra 2"></button><button><img src="img/A03.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Árvore da Vida, amostra 3"></button><button><img src="img/A04.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Árvore da Vida, amostra 4"></button><button><img src="img/A05.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Árvore da Vida, amostra 5"></button><button><img src="img/A06.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Árvore da Vida, amostra 6"></button><button><img src="img/A07.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Árvore da Vida, amostra 7"></button><button><img src="img/A08.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Árvore da Vida, amostra 8"></button><button><img src="img/A09.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Árvore da Vida, amostra 9"></button><button><img src="img/A10.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Árvore da Vida, amostra 10"></button><button tabindex="-1" aria-hidden="true"><img src="img/K02.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/A01.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/A02.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/A03.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/A04.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/A05.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/A06.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/A07.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/A08.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/A09.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/A10.webp" width="720" height="1080" loading="lazy" alt=""></button></div></div><div class="pe"><p><b>50 mapas:</b> O mapa das dez esferas, os quatro mundos, o círculo mágico, as 4 armas do mago e o corpo de luz.</p></div></div><div class="parte" style="--cor:var(--vinho)"><h3>Cabala</h3><p>Para conhecer as letras e os números por trás de tudo.</p><div class="trilho"><div class="passa"><button><img src="img/K03.webp" width="720" height="1080" loading="lazy" alt="Capa: Cabala em Mapas Visuais"></button><button><img src="img/C01.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Cabala, amostra 1"></button><button><img src="img/C02.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Cabala, amostra 2"></button><button><img src="img/C03.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Cabala, amostra 3"></button><button><img src="img/C04.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Cabala, amostra 4"></button><button><img src="img/C05.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Cabala, amostra 5"></button><button><img src="img/C06.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Cabala, amostra 6"></button><button><img src="img/C07.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Cabala, amostra 7"></button><button><img src="img/C08.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Cabala, amostra 8"></button><button><img src="img/C09.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Cabala, amostra 9"></button><button><img src="img/C10.webp" width="720" height="1080" loading="lazy" alt="Mapa visual de Cabala, amostra 10"></button><button tabindex="-1" aria-hidden="true"><img src="img/K03.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/C01.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/C02.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/C03.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/C04.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/C05.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/C06.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/C07.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/C08.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/C09.webp" width="720" height="1080" loading="lazy" alt=""></button><button tabindex="-1" aria-hidden="true"><img src="img/C10.webp" width="720" height="1080" loading="lazy" alt=""></button></div></div><div class="pe"><p><b>55 mapas:</b> O que é a Cabala, as 22 letras e seus números, os 12 signos e suas letras e os livros da Cabala.</p></div></div>
+<div class="centro"><a class="cta" href="#oferta">QUERO TODOS OS MAPAS</a></div>
+</div></section>
+
+<section class="bonus"><div class="in">
+<h2>E você ainda leva os livros que deram origem aos mapas</h2>
+<p class="sub">O mapa explica rápido. O livro aprofunda, quando você quiser.</p>
+<div class="lista"><div class="item"><img src="img/K07.webp" width="720" height="1080" loading="lazy" alt="Capa: Livro Ataque e Defesa Astral"><div><h3>Livro Ataque e Defesa Astral</h3><em>Marcelo Motta</em><p>Leia os casos contados pelo autor.</p><span>No Básico e no Completo</span></div></div><div class="item"><div class="lombada" style="--f:var(--roxo)" aria-hidden="true">Guia Por Onde Começar</div><div><h3>Guia Por Onde Começar</h3><p>Saiba qual mapa abrir primeiro.</p><span>No Básico e no Completo</span></div></div><div class="item"><img src="img/K08.webp" width="720" height="1080" loading="lazy" alt="Capa: Livro A Árvore da Vida"><div><h3>Livro A Árvore da Vida</h3><em>Israel Regardie</em><p>Aprofunde as esferas e os símbolos.</p><span>No Completo</span></div></div><div class="item"><img src="img/K09.webp" width="720" height="1080" loading="lazy" alt="Capa: Livro Curso de Cabala"><div><h3>Livro Curso de Cabala</h3><em>Paulo Stekel</em><p>Aprenda as letras hebraicas com exercícios.</p><span>No Completo</span></div></div><div class="item"><div class="lombada" style="--f:var(--roxo)" aria-hidden="true">Roteiro de Estudo de 30 Dias</div><div><h3>Roteiro de Estudo de 30 Dias</h3><p>Estude um pouco por dia, sem se perder.</p><span>No Completo</span></div></div></div>
+</div></section>
+
+<section class="oferta" id="oferta"><div class="in">
+<h2>Escolha por onde começar</h2>
+<div class="planos">
+<div class="plano"><h3>Kit Básico</h3><p>Defesa Astral</p>
+<ul><li>45 mapas visuais de Defesa Astral</li><li>Livro Ataque e Defesa Astral</li><li>Guia Por Onde Começar</li></ul>
+<p class="preco">R$ 12,90<small>à vista</small></p>
+<a class="cta simples" id="basico" href="https://pay.cakto.com.br/yfr4vwp">QUERO O BÁSICO</a></div>
+<div class="plano top"><span class="selo">Mais completo</span><h3>Kit Completo</h3><p>Defesa Astral, Árvore da Vida e Cabala</p>
+<div class="tres"><img src="img/K01.webp" width="720" height="1080" loading="lazy" alt="Defesa Astral"><img src="img/K02.webp" width="720" height="1080" loading="lazy" alt="Árvore da Vida"><img src="img/K03.webp" width="720" height="1080" loading="lazy" alt="Cabala"></div>
+<ul><li><b>150 mapas visuais:</b> 45 de Defesa Astral, 50 da Árvore da Vida e 55 de Cabala</li><li>Os 3 livros que deram origem aos mapas</li><li>Guia Por Onde Começar</li><li>Roteiro de Estudo de 30 Dias</li></ul>
+<p class="preco">R$ 27,90<small>à vista</small></p>
+<a class="cta" href="https://pay.cakto.com.br/bs3v4tg">QUERO O COMPLETO</a></div>
+</div>
+<p class="nota">Por R$ 15 a mais, você leva mais 105 mapas, dois livros e o roteiro.</p>
+</div></section>
+
+<section class="quem"><div class="in">
+<figure class="schmidt"><img src="img/professor.webp" width="800" height="1200" loading="lazy" alt="Professor Schmidt, de óculos e blazer verde, em uma biblioteca"><figcaption><b>Professor Schmidt</b></figcaption></figure><div><h2>Quem está por trás dos mapas</h2>
+<p><b>O Professor Schmidt</b> apresenta aulas gratuitas nas redes sobre Defesa Astral, Cabala e Árvore da Vida. Em cada aula, ele pega um capítulo difícil, separa o que importa e explica em português simples.</p>
+<p>Quem assistia começou a pedir o conteúdo em PDF, para estudar com calma. Foi daí que nasceram os mapas.</p>
+<h3>O que ele ensina vem de três autores</h3>
+<ul>
+<li><b>Israel Regardie</b> foi secretário de Aleister Crowley e escreveu A Árvore da Vida, uma das obras mais conhecidas da magia ocidental.</li>
+<li><b>Marcelo Motta</b> foi um dos primeiros a divulgar a obra de Crowley no Brasil. Em Ataque e Defesa Astral, ele conta casos que acompanhou.</li>
+<li><b>Paulo Stekel</b> escreveu o Curso de Cabala, que começa pelas letras hebraicas e segue até a Árvore da Vida.</li>
+</ul>
+<p>Cada mapa mostra de qual livro e de qual capítulo saiu. O livro vai junto no kit, para você abrir e conferir.</p></div>
+</div></section>
+
+<section class="garantia"><div class="in">
+<img class="selo-g" src="img/selo-garantia.webp" width="639" height="640" loading="lazy" alt="Selo: garantia de 7 dias, sem risco">
+<div><p class="sub">Baixe, abra os mapas e leia com calma. Se não gostar, peça o reembolso dentro do prazo e receba seu dinheiro de volta.</p>
+<a class="cta" href="#oferta">QUERO COMEÇAR AGORA</a></div>
+</div></section>
+
+<section class="duvidas"><div class="in">
+<h2>Dúvidas</h2>
+<details><summary>Preciso saber alguma coisa antes?</summary><p>Não. Os mapas começam do zero, e o guia mostra a ordem.</p></details>
+<details><summary>Como recebo?</summary><p>Por e-mail, em PDF, depois da confirmação do pagamento. Nada chega pelo correio.</p></details>
+<details><summary>Consigo ler no celular?</summary><p>Sim. Cada mapa foi feito para caber na tela, e você também pode imprimir.</p></details>
+<details><summary>É perigoso estudar isso?</summary><p>É um material de leitura. Você vai no seu ritmo e só pratica o que quiser.</p></details>
+<details><summary>Vai contra a minha religião?</summary><p>Os mapas apresentam uma tradição de estudo, sem pedir que você mude de fé. Os livros são obras de época e trazem opiniões fortes dos autores, inclusive sobre religião.</p></details>
+<details><summary>Os vídeos vão continuar gratuitos?</summary><p>Sim. O kit é o conteúdo organizado para consultar quando quiser.</p></details>
+<details><summary>Substitui médico ou psicólogo?</summary><p>Não. Se algo afeta seu sono, seu corpo ou sua mente, procure um profissional.</p></details>
+</div></section>
+
+<section class="fecho"><div class="in"><h2>Comece hoje pela primeira página</h2><a class="cta" href="#oferta">QUERO MEUS MAPAS</a></div></section>
+
+<footer><p>O Professor Schmidt é um personagem criado com inteligência artificial.</p></footer>
+
+<dialog id="convite" class="convite" aria-labelledby="ct">
+<div class="ini"><h2 id="ct">Você foi convidado para uma <b>oferta especial</b></h2>
+<p>Gire a roleta para abrir o seu convite.</p>
+<div class="roda"><svg viewBox="0 0 400 412" role="img" aria-label="Roleta do convite"><defs><linearGradient id="au" x2="1" y2="1"><stop stop-color="#fbe7a6"/><stop offset=".5" stop-color="#c98f2c"/><stop offset="1" stop-color="#f6d98b"/></linearGradient></defs><g transform="translate(0 10)"><g class="giro"><circle cx="200" cy="200" r="196" fill="url(#au)"/><circle cx="200" cy="200" r="174" fill="#1c0f3a"/><path d="M200 200L155.5 33.9A172 172 0 0 1 244.5 33.9Z" fill="#5a35a0" stroke="#e2b04a" stroke-width="3"/><path d="M200 200L244.5 33.9A172 172 0 0 1 321.6 78.4Z" fill="#1c0f3a" stroke="#e2b04a" stroke-width="3"/><path d="M200 200L321.6 78.4A172 172 0 0 1 366.1 155.5Z" fill="#0e5a40" stroke="#e2b04a" stroke-width="3"/><path d="M200 200L366.1 155.5A172 172 0 0 1 366.1 244.5Z" fill="#1c0f3a" stroke="#e2b04a" stroke-width="3"/><path d="M200 200L366.1 244.5A172 172 0 0 1 321.6 321.6Z" fill="#7d182d" stroke="#e2b04a" stroke-width="3"/><path d="M200 200L321.6 321.6A172 172 0 0 1 244.5 366.1Z" fill="#1c0f3a" stroke="#e2b04a" stroke-width="3"/><path d="M200 200L244.5 366.1A172 172 0 0 1 155.5 366.1Z" fill="#5a35a0" stroke="#e2b04a" stroke-width="3"/><path d="M200 200L155.5 366.1A172 172 0 0 1 78.4 321.6Z" fill="#1c0f3a" stroke="#e2b04a" stroke-width="3"/><path d="M200 200L78.4 321.6A172 172 0 0 1 33.9 244.5Z" fill="#0e5a40" stroke="#e2b04a" stroke-width="3"/><path d="M200 200L33.9 244.5A172 172 0 0 1 33.9 155.5Z" fill="#1c0f3a" stroke="#e2b04a" stroke-width="3"/><path d="M200 200L33.9 155.5A172 172 0 0 1 78.4 78.4Z" fill="#7d182d" stroke="#e2b04a" stroke-width="3"/><path d="M200 200L78.4 78.4A172 172 0 0 1 155.5 33.9Z" fill="#1c0f3a" stroke="#e2b04a" stroke-width="3"/><circle cx="200.0" cy="16.0" r="4.5" fill="#fff3c9"/><circle cx="247.6" cy="22.3" r="4.5" fill="#fff3c9"/><circle cx="292.0" cy="40.7" r="4.5" fill="#fff3c9"/><circle cx="330.1" cy="69.9" r="4.5" fill="#fff3c9"/><circle cx="359.3" cy="108.0" r="4.5" fill="#fff3c9"/><circle cx="377.7" cy="152.4" r="4.5" fill="#fff3c9"/><circle cx="384.0" cy="200.0" r="4.5" fill="#fff3c9"/><circle cx="377.7" cy="247.6" r="4.5" fill="#fff3c9"/><circle cx="359.3" cy="292.0" r="4.5" fill="#fff3c9"/><circle cx="330.1" cy="330.1" r="4.5" fill="#fff3c9"/><circle cx="292.0" cy="359.3" r="4.5" fill="#fff3c9"/><circle cx="247.6" cy="377.7" r="4.5" fill="#fff3c9"/><circle cx="200.0" cy="384.0" r="4.5" fill="#fff3c9"/><circle cx="152.4" cy="377.7" r="4.5" fill="#fff3c9"/><circle cx="108.0" cy="359.3" r="4.5" fill="#fff3c9"/><circle cx="69.9" cy="330.1" r="4.5" fill="#fff3c9"/><circle cx="40.7" cy="292.0" r="4.5" fill="#fff3c9"/><circle cx="22.3" cy="247.6" r="4.5" fill="#fff3c9"/><circle cx="16.0" cy="200.0" r="4.5" fill="#fff3c9"/><circle cx="22.3" cy="152.4" r="4.5" fill="#fff3c9"/><circle cx="40.7" cy="108.0" r="4.5" fill="#fff3c9"/><circle cx="69.9" cy="69.9" r="4.5" fill="#fff3c9"/><circle cx="108.0" cy="40.7" r="4.5" fill="#fff3c9"/><circle cx="152.4" cy="22.3" r="4.5" fill="#fff3c9"/><circle cx="200" cy="200" r="52" fill="#1c0f3a" stroke="url(#au)" stroke-width="5"/><path d="M200 200L195.9 174.3L200.0 153.0L204.1 174.3Z" fill="#e2b04a"/><path d="M200 200L209.3 175.7L223.5 159.3L216.4 179.8Z" fill="#e2b04a"/><path d="M200 200L220.2 183.6L240.7 176.5L224.3 190.7Z" fill="#e2b04a"/><path d="M200 200L225.7 195.9L247.0 200.0L225.7 204.1Z" fill="#e2b04a"/><path d="M200 200L224.3 209.3L240.7 223.5L220.2 216.4Z" fill="#e2b04a"/><path d="M200 200L216.4 220.2L223.5 240.7L209.3 224.3Z" fill="#e2b04a"/><path d="M200 200L204.1 225.7L200.0 247.0L195.9 225.7Z" fill="#e2b04a"/><path d="M200 200L190.7 224.3L176.5 240.7L183.6 220.2Z" fill="#e2b04a"/><path d="M200 200L179.8 216.4L159.3 223.5L175.7 209.3Z" fill="#e2b04a"/><path d="M200 200L174.3 204.1L153.0 200.0L174.3 195.9Z" fill="#e2b04a"/><path d="M200 200L175.7 190.7L159.3 176.5L179.8 183.6Z" fill="#e2b04a"/><path d="M200 200L183.6 179.8L176.5 159.3L190.7 175.7Z" fill="#e2b04a"/><circle cx="200" cy="200" r="24" fill="url(#au)"/></g></g><path d="M180 2H220L200 46Z" fill="#fff3c9" stroke="#7d5312" stroke-width="3" stroke-linejoin="round"/></svg></div>
+<button class="cta" id="girar">GIRAR A ROLETA</button></div>
+<div class="fim" aria-live="polite"><h2>Seu convite inclui <b>tudo</b></h2>
+<div class="tres"><img src="img/K01.webp" width="720" height="1080" loading="lazy" alt="Defesa Astral"><img src="img/K02.webp" width="720" height="1080" loading="lazy" alt="Árvore da Vida"><img src="img/K03.webp" width="720" height="1080" loading="lazy" alt="Cabala"></div>
+<p>Kit Completo: 150 mapas, 3 livros, guia e roteiro de estudo.</p>
+<p class="de">De <s>R$ 27,90</s> por</p><p class="por">R$ 19,90</p>
+<a class="cta" href="https://pay.cakto.com.br/3fszq7b">ACEITAR O CONVITE</a></div>
+<a class="linkx" id="so-basico" href="https://pay.cakto.com.br/yfr4vwp">Quero só o Básico por R$ 12,90</a>
+</dialog>
+<dialog id="zoom"><img alt=""><form method="dialog"><button>Fechar</button></form></dialog>
+<script>
+// carrega todas as páginas do carrossel quando ele se aproxima da tela, para nenhuma aparecer em branco
+const ob=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll('img').forEach(i=>i.loading='eager');ob.unobserve(e.target)}}),{rootMargin:'900px'});
+document.querySelectorAll('.trilho').forEach(t=>ob.observe(t));
+const z=document.getElementById('zoom'),zi=z.querySelector('img');
+document.querySelectorAll('.trilho button').forEach(b=>b.onclick=()=>{const i=b.querySelector('img');zi.src=i.src;zi.alt=i.alt;z.showModal()});
+z.onclick=e=>{if(e.target===z)z.close()};
+
+// convite: abre ao escolher o Basico; todo giro abre o mesmo convite
+const cv=document.getElementById('convite'),bt=document.getElementById('girar');
+// quem ja viu a pagina de saida nao recebe outro convite, como ela promete. ?ver=1 libera para teste
+const ver=new URLSearchParams(location.search).has('ver');let visto=false;try{visto=!ver&&localStorage.getItem('convite')==='visto'}catch{}
+document.getElementById('basico').onclick=e=>{if(visto)return;e.preventDefault();cv.showModal();cv.scrollTop=0};
+document.getElementById('so-basico').onclick=e=>{if(e.currentTarget.getAttribute('href')==='#oferta'){e.preventDefault();cv.close()}};
+bt.onclick=()=>{bt.disabled=true;const calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ cv.querySelector('.giro').style.transform='rotate('+(1800+Math.random()*360)+'deg)';
+ setTimeout(()=>{cv.classList.add('aberto');cv.scrollTop=0},calmo?300:4900)};
+// ancoras sem criar historico, para o botao Voltar significar mesmo sair
+document.querySelectorAll('a[href="#oferta"]').forEach(a=>a.addEventListener('click',e=>{if(e.defaultPrevented)return;e.preventDefault();if(cv.open)cv.close();document.getElementById('oferta').scrollIntoView()}));
+// saida: so no botao Voltar. Na pagina do convite, voltar de novo sai de verdade
+if(!visto&&!history.state){history.replaceState({p:'saida'},'');history.pushState({p:'pagina'},'')}
+addEventListener('popstate',e=>{if(e.state&&e.state.p==='saida')location.replace('convite.html'+location.search)});
+</script>
+</body></html>
