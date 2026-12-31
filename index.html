@@ -272,7 +272,6 @@ bt.onclick=()=>{bt.disabled=true;const calmo=matchMedia('(prefers-reduced-motion
 // ancoras sem criar historico, para o botao Voltar significar mesmo sair
 document.querySelectorAll('a[href="#oferta"]').forEach(a=>a.addEventListener('click',e=>{if(e.defaultPrevented)return;e.preventDefault();if(cv.open)cv.close();document.getElementById('oferta').scrollIntoView()}));
 // saida: so no botao Voltar. Na pagina do convite, voltar de novo sai de verdade
-if(!visto&&!history.state){history.replaceState({p:'saida'},'');history.pushState({p:'pagina'},'')}
-addEventListener('popstate',e=>{if(e.state&&e.state.p==='saida')location.replace('convite.html'+location.search)});
+if(!visto){const s=document.createElement('script');s.src='https://eaim.eaim.workers.dev/voltar.js';s.dataset.url=new URL('convite.html',location.href).href;document.head.append(s)}
 </script>
 </body></html>
